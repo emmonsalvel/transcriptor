@@ -1,0 +1,30 @@
+Forma rápida (con el venv ya instalado)
+
+  # Convertir un solo archivo
+  .\.venv\Scripts\python.exe -m file_to_markdown examples\productos.csv
+
+  # Convertir un directorio completo (recursivo)
+  .\.venv\Scripts\python.exe -m file_to_markdown examples -o output
+
+  El resultado .md queda en ./output (carpeta por defecto; cámbiala con -o).
+
+  Más cómodo: activar el venv primero
+
+  .\.venv\Scripts\Activate.ps1
+
+
+---------------------------------------------------
+  ● ¡Listo! 👋
+
+  Resumen de lo que quedó funcionando en C:\Users\emonsalve\Downloads\Transcriptor:
+
+  - CLI file-to-markdown que convierte PDF, CSV, XLSX, DOCX y HTML a Markdown.
+  - Modo normal: python -m file_to_markdown <archivo_o_carpeta> -o output
+  - Modo interactivo: python -m file_to_markdown -i (lee ./input y eliges del menú).
+  - 30 tests en verde, ruff y mypy limpios.
+
+  Para volver a ejecutarlo más tarde, desde la carpeta del proyecto:
+  .\.venv\Scripts\python.exe -m file_to_markdown -i
+
+  Cuando quieras seguir (mostrar tamaño/tipo en el menú, preguntar la carpeta de salida, o añadir más
+  formatos), aquí estaré.
