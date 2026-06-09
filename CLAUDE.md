@@ -16,6 +16,7 @@ src/file_to_markdown/ — código fuente
 
 __main__.py — entrada de `python -m file_to_markdown`; delega en cli.main()
 cli.py — parseo de argumentos (argparse) y función main()
+gui.py — app de escritorio (Tkinter); reutiliza core, no convierte por su cuenta
 core.py — orquesta lectura, conversión y escritura
 registry.py — mapea extensión de archivo → converter
 base.py — define la interfaz BaseConverter

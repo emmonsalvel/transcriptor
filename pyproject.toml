@@ -26,6 +26,7 @@ dev = [
 
 [project.scripts]
 file-to-markdown = "file_to_markdown.cli:main"
+file-to-markdown-gui = "file_to_markdown.gui:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/file_to_markdown"]
