@@ -14,10 +14,14 @@ Estructura del proyecto
 
 src/file_to_markdown/ — código fuente
 
-cli.py — punto de entrada de la CLI (argparse)
-converters/ — un módulo por formato (pdf.py, csv.py, docx.py, etc.)
-registry.py — mapea extensión de archivo → converter
+__main__.py — entrada de `python -m file_to_markdown`; delega en cli.main()
+cli.py — parseo de argumentos (argparse) y función main()
 core.py — orquesta lectura, conversión y escritura
+registry.py — mapea extensión de archivo → converter
+base.py — define la interfaz BaseConverter
+errors.py — define la excepción ConversionError
+converters/ — un módulo por formato (pdf.py, csv.py, docx.py, xlsx.py, html.py)
+  _tables.py — helper compartido para renderizar DataFrames como tablas markdown
 
 
 tests/ — espejo de la estructura de src/, con fixtures en tests/fixtures/
