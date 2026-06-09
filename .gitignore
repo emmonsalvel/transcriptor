@@ -9,3 +9,8 @@ venv/
 .ruff_cache/
 input/
 examples/
+
+# PyInstaller (el .spec SÍ se versiona; build/ y dist/ no)
+build/
+dist/
+test_exe_out/
